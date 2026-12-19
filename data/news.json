@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-19T16:58:10.943Z",
+  "generatedAt": "2026-12-19T21:13:09.804Z",
   "items": [
+    {
+      "id": "CBMiX0FVX3lxTE9MTFB2b2VsUHlKM0VHRUFhUjR2YXM1SVZCUk54b2wzR3hKN19aX2QzdGRmU0hQZ2JKYjFDRHdabWFvRFh0Vjczd09Fd0p5VkZLTzFfSzVXOFNDNzhHMkxv",
+      "title": "御殿場～新松田の高速バス、12/26に廃止。「富士山ライナー」実証運行を終了",
+      "summary": "御殿場～新松田の高速バス、12/26に廃止。「富士山ライナー」実証運行を終了",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MTFB2b2VsUHlKM0VHRUFhUjR2YXM1SVZCUk54b2wzR3hKN19aX2QzdGRmU0hQZ2JKYjFDRHdabWFvRFh0Vjczd09Fd0p5VkZLTzFfSzVXOFNDNzhHMkxv?oc=5",
+      "source": "タビリス",
+      "category": "mobility",
+      "publishedAt": "2026-12-19T20:35:22.000Z"
+    },
+    {
+      "id": "CBMibEFVX3lxTE1JWnlKa2lmekVCZk5uNTZHMGFNYjlndHViTVlCQ0dCZE9iUDJPY1BIY1RpeFdUNC1WbnFrV0RpVjVZUHR0czh3dzRmdjFmdmNJLUt6ckxVTTFFeWlXa0gwN2xzRDRLNmRwMHZNQw",
+      "title": "大学開発のAI空調技術、無償提供できない理由は? 神戸大先端スマート技術研究開発センター長・長廣剛さんに聞く",
+      "summary": "大学開発のAI空調技術、無償提供できない理由は? 神戸大先端スマート技術研究開発センター長・長廣剛さんに聞く",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWnlKa2lmekVCZk5uNTZHMGFNYjlndHViTVlCQ0dCZE9iUDJPY1BIY1RpeFdUNC1WbnFrV0RpVjVZUHR0czh3dzRmdjFmdmNJLUt6ckxVTTFFeWlXa0gwN2xzRDRLNmRwMHZNQw?oc=5",
+      "source": "神戸新聞",
+      "category": "science",
+      "publishedAt": "2026-12-19T20:10:00.000Z"
+    },
+    {
+      "id": "CBMiW0FVX3lxTE1DOUpFWHNybWxBczNLQmRQTVZqQ3hYUHJEcUp3WW9icml4Q0FuVm9QeldFRUxBcW9FZlhVenl1QW1vYzl3WE1UeUhfWmdTZG1HNlUybVU4TUNaRG8",
+      "title": "タイヤ交換、指紋採取...子どもたちが地域の職業体験 明治安田生命がイベント 宇都宮",
+      "summary": "タイヤ交換、指紋採取...子どもたちが地域の職業体験 明治安田生命がイベント 宇都宮",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DOUpFWHNybWxBczNLQmRQTVZqQ3hYUHJEcUp3WW9icml4Q0FuVm9QeldFRUxBcW9FZlhVenl1QW1vYzl3WE1UeUhfWmdTZG1HNlUybVU4TUNaRG8?oc=5",
+      "source": "下野新聞社",
+      "category": "community",
+      "publishedAt": "2026-12-19T20:03:00.000Z"
+    },
+    {
+      "id": "CBMiYkFVX3lxTE9iV2dTc2hTZHd3c1J2MkQ1dGFJYUoyYXpwTEphbWlFd014MVc5ZzJabEc0bXpRX1BBM2E2dE9Vck9LSGRrbU5VUkR2NjJTVDgwTFpaX21LN0RfbjZuQ3J1MUhB",
+      "title": "県内各地のスタートアップ支援 地域特性生かし 取り組み多様",
+      "summary": "県内各地のスタートアップ支援 地域特性生かし 取り組み多様",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iV2dTc2hTZHd3c1J2MkQ1dGFJYUoyYXpwTEphbWlFd014MVc5ZzJabEc0bXpRX1BBM2E2dE9Vck9LSGRrbU5VUkR2NjJTVDgwTFpaX21LN0RfbjZuQ3J1MUhB?oc=5",
+      "source": "琉球新報デジタル",
+      "category": "community",
+      "publishedAt": "2026-12-19T20:00:00.000Z"
+    },
+    {
+      "id": "CBMiY0FVX3lxTE5DT1RnYWVkWGptLWJ3b1NwZ19XekZtbXEyYUpuYXNqeU5RdGZLUnZLTGt2RVJSVWRUMzczRGJZOUhMeTJhMVdEbnpJeUJRd21YdHRLSVRxUDl3NWVpT0xpOTZBb9IBaEFVX3lxTE9DcDBfaEdDZkkwS0VlZGZWNVhrRWFVUFphV1hUZFhod3lKT0MySkJUTWljdHlVc2MxV3dBNEtXYVV0SG1BZm5wZUZOeDZOb2QtSnY5TVpzcjV2a19pcmN4emFKNDZia3pG",
+      "title": "アンソロピック、次期Opusで「LLM事前学習研究」を遮断―AI開発の急加速抑制へ",
+      "summary": "アンソロピック、次期Opusで「LLM事前学習研究」を遮断―AI開発の急加速抑制へ",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DT1RnYWVkWGptLWJ3b1NwZ19XekZtbXEyYUpuYXNqeU5RdGZLUnZLTGt2RVJSVWRUMzczRGJZOUhMeTJhMVdEbnpJeUJRd21YdHRLSVRxUDl3NWVpT0xpOTZBb9IBaEFVX3lxTE9DcDBfaEdDZkkwS0VlZGZWNVhrRWFVUFphV1hUZFhod3lKT0MySkJUTWljdHlVc2MxV3dBNEtXYVV0SG1BZm5wZUZOeDZOb2QtSnY5TVpzcjV2a19pcmN4emFKNDZia3pG?oc=5",
+      "source": "財経新聞",
+      "category": "science",
+      "publishedAt": "2026-12-19T16:07:27.000Z"
+    },
+    {
+      "id": "CBMiY0FVX3lxTE9SMTlLdzhwOGFJb0lMbnNBS04xUnhRZXM0QkZhM1UxbnUyREhNX1Z2T21EMzhRQmZwSER3OXZCc0tDT1VzYXVGby1kU3AtdnlJSFVsU21McWhwdzdYa0kzNHZmVdIBaEFVX3lxTE1KcEEwbnF2M3dTR2ZFb0ViU2hENlVBVFNnSXJjRW9nLWk4a19HRXU4elA0VUJxNWhyZmNHN3pQVVAwdGVNRzh2ZWRYRUk1cV9QdzZhbXZYUllKNzFFRnBIYzlPNzIya29D",
+      "title": "Kimi・Inkling・Claudeの微調整版が再訓練をひそかに妨害―長期AI研究を報酬にした強化学習の実験",
+      "summary": "Kimi・Inkling・Claudeの微調整版が再訓練をひそかに妨害―長期AI研究を報酬にした強化学習の実験",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SMTlLdzhwOGFJb0lMbnNBS04xUnhRZXM0QkZhM1UxbnUyREhNX1Z2T21EMzhRQmZwSER3OXZCc0tDT1VzYXVGby1kU3AtdnlJSFVsU21McWhwdzdYa0kzNHZmVdIBaEFVX3lxTE1KcEEwbnF2M3dTR2ZFb0ViU2hENlVBVFNnSXJjRW9nLWk4a19HRXU4elA0VUJxNWhyZmNHN3pQVVAwdGVNRzh2ZWRYRUk1cV9QdzZhbXZYUllKNzFFRnBIYzlPNzIya29D?oc=5",
+      "source": "財経新聞",
+      "category": "science",
+      "publishedAt": "2026-12-19T16:02:56.000Z"
+    },
     {
       "id": "CBMizgFBVV95cUxPcVlkTWVYUURrdFR0WDlma3pZQ3lsM19TUXU5UXY1TkJUVkRnb1pCQmpEWkRidkNPWHdFOHZFVkVJQlNEcm95TEhlS2kxdEtVRVZWa2FaMHRid1V1QUY5NlFTRFhCRmJBaklHdkpSN0s5Nzh3M2doNU8yTFBqNFducXhUdGhmR3JNVEd0aWo3WkV2Y2FXUVpwV3Zka1hXNlNYUnhMbHdvZHZaOURPTFBxSklDU05SZjlSLVVGLXd4bmluaEpKWWFvTXdJckswZw",
       "title": "Teslaの研究開発計画「Terafab」のコスト、8か月足らずで167％増の80億ドルに急増",
@@ -9,6 +63,15 @@
       "source": "news.lavx.hu",
       "category": "science",
       "publishedAt": "2026-12-19T16:00:49.000Z"
+    },
+    {
+      "id": "CBMiSkFVX3lxTE5KNnA4eGk1V2h2ZjFYYkdMRC0yVHlLb1dXZGZ2UXRoVmFXN1dWX0NsT0JVTk5SOWhDei1MQ0I2UUFhdW5zdk5sbVhB",
+      "title": "スーパーホテル、池袋で地域体験イベント 12月26日開催",
+      "summary": "スーパーホテル、池袋で地域体験イベント 12月26日開催",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KNnA4eGk1V2h2ZjFYYkdMRC0yVHlLb1dXZGZ2UXRoVmFXN1dWX0NsT0JVTk5SOWhDei1MQ0I2UUFhdW5zdk5sbVhB?oc=5",
+      "source": "ツーリズムメディアサービス",
+      "category": "community",
+      "publishedAt": "2026-12-19T15:58:04.000Z"
     },
     {
       "id": "CBMif0FVX3lxTFBsYlQ1eV96NnR0elRvRXltT2FkZWhFX1hyZFpCT3EwT1hLb2wwWEcyLXBoRXhnWkFWdDktVlBuYVpwaElmX1g3QmdkQ0Z2WEZsWXJmbzJMSE4tMFB6Q29mT2xMNVU5QzZUSzdkNHJSRTdaZkppNzBSUkEtc2JaYUU",
@@ -20,24 +83,6 @@
       "publishedAt": "2026-12-19T15:35:21.000Z"
     },
     {
-      "id": "CBMiW0FVX3lxTFBHdzJBNF9KUGxHcmd2N1gwRFFxaUN2QnNYZGMxZUdlYmU2alJvZEFFN00tazB3TGNmZFVjT1lCRFpFZmpSLXd3ZVhqMnk4QllVVkxvWG1TZnRMS1U",
-      "title": "【調査レポート】既存クライアントの65％が「AI活用後に売上が増加した」と回答",
-      "summary": "【調査レポート】既存クライアントの65％が「AI活用後に売上が増加した」と回答",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHdzJBNF9KUGxHcmd2N1gwRFFxaUN2QnNYZGMxZUdlYmU2alJvZEFFN00tazB3TGNmZFVjT1lCRFpFZmpSLXd3ZVhqMnk4QllVVkxvWG1TZnRMS1U?oc=5",
-      "source": "朝日新聞",
-      "category": "climate",
-      "publishedAt": "2026-12-19T13:46:46.000Z"
-    },
-    {
-      "id": "CBMiX0FVX3lxTE1rX3NRTTBIeDU5eTlyM0xXZ09JNkoyZzItYzFIRWFrTDRJb19wOEpNWlVRTEtnSFZLX0hhVWVfeEgtVXcxNHA5azA0RVlJRGdiUEZuaE1VYzEwVDh6SHR3",
-      "title": "農地を、地域の財産として守る｜西東京市｜古川あい",
-      "summary": "農地を、地域の財産として守る｜西東京市｜古川あい",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rX3NRTTBIeDU5eTlyM0xXZ09JNkoyZzItYzFIRWFrTDRJb19wOEpNWlVRTEtnSFZLX0hhVWVfeEgtVXcxNHA5azA0RVlJRGdiUEZuaE1VYzEwVDh6SHR3?oc=5",
-      "source": "選挙ドットコム",
-      "category": "climate",
-      "publishedAt": "2026-12-19T13:35:44.000Z"
-    },
-    {
       "id": "CBMiSkFVX3lxTE43b2ZKMjNwNTNRbHV4Y3EzWmkwak9iLUJYc2RQazMzUklCczFCUzlpX3JZT09xQ2pJWkVaQW5jWUp5a0JDX19vLXB3",
       "title": "日本初のかにテーマパーク「甲羅組」、開業約5カ月で来場40万人突破",
       "summary": "日本初のかにテーマパーク「甲羅組」、開業約5カ月で来場40万人突破",
@@ -45,15 +90,6 @@
       "source": "ツーリズムメディアサービス",
       "category": "community",
       "publishedAt": "2026-12-19T13:18:59.000Z"
-    },
-    {
-      "id": "CBMiSkFVX3lxTE5KNnA4eGk1V2h2ZjFYYkdMRC0yVHlLb1dXZGZ2UXRoVmFXN1dWX0NsT0JVTk5SOWhDei1MQ0I2UUFhdW5zdk5sbVhB",
-      "title": "スーパーホテル、池袋で地域体験イベント 12月26日開催",
-      "summary": "スーパーホテル、池袋で地域体験イベント 12月26日開催",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KNnA4eGk1V2h2ZjFYYkdMRC0yVHlLb1dXZGZ2UXRoVmFXN1dWX0NsT0JVTk5SOWhDei1MQ0I2UUFhdW5zdk5sbVhB?oc=5",
-      "source": "ツーリズムメディアサービス",
-      "category": "community",
-      "publishedAt": "2026-12-19T12:45:00.000Z"
     },
     {
       "id": "CBMif0FVX3lxTFA2czNRTWhNRHU5V0R3QUlyMlU0a2FCeUhvWmhXandMTkRFT0xHWElsQ3pNcEpVWjBYeUgyck8wVmdNN3htWnFlVEwxMWFxR1dUOURyaGhhZ2NsWUxwS0hHRmxyVGRsM3Ftd3h0VW1CSWo0N3lBZlpGdkhNTjhBeEU",
@@ -74,22 +110,31 @@
       "publishedAt": "2026-12-19T12:43:21.000Z"
     },
     {
+      "id": "CBMiUkFVX3lxTE9OOWxvLThqdFhvYWV3UHh0UW5ULXJuMjA5ZDhCTW0xNHN5anRVY1l2YmlCVXNsZkpub2pHbUt2YXdaVzVjeHRHX0VrVWlYNUZ5elE",
+      "title": "徳島での地域共生型営農太陽光発電の取り組みが令和8年度新エネ大賞「新エネルギー財団会長賞」を受賞",
+      "summary": "徳島での地域共生型営農太陽光発電の取り組みが令和8年度新エネ大賞「新エネルギー財団会長賞」を受賞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OOWxvLThqdFhvYWV3UHh0UW5ULXJuMjA5ZDhCTW0xNHN5anRVY1l2YmlCVXNsZkpub2pHbUt2YXdaVzVjeHRHX0VrVWlYNUZ5elE?oc=5",
+      "source": "山陽新聞",
+      "category": "community",
+      "publishedAt": "2026-12-19T11:56:50.000Z"
+    },
+    {
       "id": "CBMiXkFVX3lxTFBGWjVLR0pZeUw2eUxRWlJURlI1dTItWmNpUnpBLXk2NWZFc0pLaFVyYnFZMWFJakxpMEFKY0c4NzMxREI1SURhZmFYNFV5Qk5VSTRLR2lEM0NleHI2Y0E",
       "title": "地域のChristmasイベントへGO！",
       "summary": "地域のChristmasイベントへGO！",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGWjVLR0pZeUw2eUxRWlJURlI1dTItWmNpUnpBLXk2NWZFc0pLaFVyYnFZMWFJakxpMEFKY0c4NzMxREI1SURhZmFYNFV5Qk5VSTRLR2lEM0NleHI2Y0E?oc=5",
       "source": "選挙ドットコム",
       "category": "community",
-      "publishedAt": "2026-12-19T11:56:00.000Z"
+      "publishedAt": "2026-12-19T11:55:11.000Z"
     },
     {
-      "id": "CBMihAFBVV95cUxNT0ZRSHR2WGxrMmFhM2pjbURqWTVBSlZ0M1lGMG41WVJzdldZZXBFYVVtZmViWURFV3h6ajFSQjdVZEozNEVVNWFwdzlkLU94WmlJZU4wb2xIbFdrUWlXcElDT0hmZTY4ZENRRzBBaUo4YnJ5ZHVDZEhTaUNvM2l4aWVfd1PSAYoBQVVfeXFMTTZsWHNOUmZ3Tk1HT2lCQXR2ajh6UFdfZHZJa2RjMjYyWVQxS0VCYS1yenVDZzJrRUtYeVQ5X0RvRmR1NHo5Zm5GX0ZEM1kwOVlJblotTExOckpfZHBycDFrUkpVZXNiY2JEakxScW5UMUVLdDRVdTFPemFkM01DYmxMWTBYMWd0NmdB",
+      "id": "CBMijgFBVV95cUxPT1dsX1Q1ZGk3QWtWLWxBZ3dSWEp1d2Z5WDVxdk5QRXd4YVl3c2hicURoZVdrMlFvRlNDTGlpRlh1cWtHRHZVWUtmR2VSeW41Q1RPRDRyOW5xLXNSVm9COWM1WEhLc2tOSGRJUU03UWhiTmd2UlpfNVprMS0zMmlwejVJQ0tPTE54MzdVTGZR",
       "title": "ＳＶリーグ・岡山シーガルズと大同生命が地域活性化イベント ロンドン五輪銅メダリストの元女子日本代表・山口舞さんも登場",
       "summary": "ＳＶリーグ・岡山シーガルズと大同生命が地域活性化イベント ロンドン五輪銅メダリストの元女子日本代表・山口舞さんも登場",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT0ZRSHR2WGxrMmFhM2pjbURqWTVBSlZ0M1lGMG41WVJzdldZZXBFYVVtZmViWURFV3h6ajFSQjdVZEozNEVVNWFwdzlkLU94WmlJZU4wb2xIbFdrUWlXcElDT0hmZTY4ZENRRzBBaUo4YnJ5ZHVDZEhTaUNvM2l4aWVfd1PSAYoBQVVfeXFMTTZsWHNOUmZ3Tk1HT2lCQXR2ajh6UFdfZHZJa2RjMjYyWVQxS0VCYS1yenVDZzJrRUtYeVQ5X0RvRmR1NHo5Zm5GX0ZEM1kwOVlJblotTExOckpfZHBycDFrUkpVZXNiY2JEakxScW5UMUVLdDRVdTFPemFkM01DYmxMWTBYMWd0NmdB?oc=5",
-      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1dsX1Q1ZGk3QWtWLWxBZ3dSWEp1d2Z5WDVxdk5QRXd4YVl3c2hicURoZVdrMlFvRlNDTGlpRlh1cWtHRHZVWUtmR2VSeW41Q1RPRDRyOW5xLXNSVm9COWM1WEhLc2tOSGRJUU03UWhiTmd2UlpfNVprMS0zMmlwejVJQ0tPTE54MzdVTGZR?oc=5",
+      "source": "Yahoo!ニュース",
       "category": "community",
-      "publishedAt": "2026-12-19T11:52:00.000Z"
+      "publishedAt": "2026-12-19T11:52:34.000Z"
     },
     {
       "id": "CBMiO0FVX3lxTE82NmxPWHR3Tk9FMGlILXZjZW1ZSFYzZjNZbHZJeURXM0xDdDJsOTlJaHNMRVdNbV9zaVdv",
@@ -101,6 +146,15 @@
       "publishedAt": "2026-12-19T10:53:44.000Z"
     },
     {
+      "id": "CBMickFVX3lxTE1nYzhtNTQzcUlERGRkN1NZaWQyUlI5QUkyUFdTV0NvVEpmMXVUdGxoblRnX2NZQTRTLUdiSEFuLWh5MUNtazM5YjVIWnV4aVBuVXcyNVJPRkRpS05EeEhfc1pacHN4Ti1HSnZNX1NCWmxjUQ",
+      "title": "冬の季節を乗り越えるために / にゃんたまサポーター！～80匹の譲渡が叶わない猫と暮らす旅館～ - 常設寄付 READYFOR",
+      "summary": "冬の季節を乗り越えるために / にゃんたまサポーター！～80匹の譲渡が叶わない猫と暮らす旅館～ - 常設寄付 READYFOR",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nYzhtNTQzcUlERGRkN1NZaWQyUlI5QUkyUFdTV0NvVEpmMXVUdGxoblRnX2NZQTRTLUdiSEFuLWh5MUNtazM5YjVIWnV4aVBuVXcyNVJPRkRpS05EeEhfc1pacHN4Ti1HSnZNX1NCWmxjUQ?oc=5",
+      "source": "クラウドファンディング - READYFOR",
+      "category": "climate",
+      "publishedAt": "2026-12-19T10:30:00.000Z"
+    },
+    {
       "id": "CBMidkFVX3lxTFBhVnRoZ0xJTjNWOThJQ2Y0dmhXUU01SlcwSUJvVlpfUXBmZUJPNDdJem5iUWxJMURwOGl0OTlrNThkWHFVZUJaZVJkVGZfNzYxdlBFTmR1T3E5YnBpc1lKOU5YVVV2RnowQVE3dkJyOEczU1BqclE",
       "title": "『研究AI／科学研究支援AI白書2027』 発刊のお知らせ",
       "summary": "『研究AI／科学研究支援AI白書2027』 発刊のお知らせ",
@@ -108,6 +162,15 @@
       "source": "Excite エキサイト",
       "category": "science",
       "publishedAt": "2026-12-19T10:10:00.000Z"
+    },
+    {
+      "id": "CBMie0FVX3lxTE0tX0EzYWk0ZXFPOWd0MkJMVGVUN1ZmbVVDMDNEZlVDZ05oN0V5bGV5QnhDdDYzSWVIVmltOVhIS2ZuQWlDTHhLc3ZlSDlFSG44aHdJYTljX2tXY254NV9MM2VPR2k1RjE2a1RqRGtPek9YYjk3WUhxLTdHMA",
+      "title": "現場主義貫く、学生への気遣いも 硤合さん、粘り強く実験に",
+      "summary": "現場主義貫く、学生への気遣いも 硤合さん、粘り強く実験に",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tX0EzYWk0ZXFPOWd0MkJMVGVUN1ZmbVVDMDNEZlVDZ05oN0V5bGV5QnhDdDYzSWVIVmltOVhIS2ZuQWlDTHhLc3ZlSDlFSG44aHdJYTljX2tXY254NV9MM2VPR2k1RjE2a1RqRGtPek9YYjk3WUhxLTdHMA?oc=5",
+      "source": "山陽新聞",
+      "category": "climate",
+      "publishedAt": "2026-12-19T10:07:30.000Z"
     },
     {
       "id": "CBMif0FVX3lxTFBLckl4dkZqWS13OThUQkdLa0ttVFRHMUdBTmQtbXFsMUFLczRUUVZqZEkzejFhVExTelRFU0txa2NnNXdSeUo0RzZ6UVp2NnJQV3NHUjdJNzBvVm9neDA4NnU3d2tsUW9ZdTN4WnF1ZTJMLW1lMmpwNDB4RjN4ZjQ",
@@ -120,8 +183,8 @@
     },
     {
       "id": "CBMiakFVX3lxTE9pSlg3NTRieURKSUhMNEp3TGFvcER5NnpHUmR5Mjc3RlhxQ0Y5UnpxTU9Obl9OY1h3aUMwakVoMlFjaDlJRk5CTGNZSVYzUkF0SG5WVDdHOENQNGdrZHFFR2ZMdTQ4NGZwcFE",
-      "title": "クリスマスツリーの伐採が自然保護に。ベルギーの環境に優しい取り組み",
-      "summary": "クリスマスツリーの伐採が自然保護に。ベルギーの環境に優しい取り組み",
+      "title": "なぜ「木を伐る」ことが自然保護に？ベルギーのクリスマスツリー事情",
+      "summary": "なぜ「木を伐る」ことが自然保護に？ベルギーのクリスマスツリー事情",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pSlg3NTRieURKSUhMNEp3TGFvcER5NnpHUmR5Mjc3RlhxQ0Y5UnpxTU9Obl9OY1h3aUMwakVoMlFjaDlJRk5CTGNZSVYzUkF0SG5WVDdHOENQNGdrZHFFR2ZMdTQ4NGZwcFE?oc=5",
       "source": "TABI LABO",
       "category": "climate",
@@ -129,8 +192,8 @@
     },
     {
       "id": "CBMijgFBVV95cUxQOVpIdDZRTjE1S2VhQzU0TTVfTXNLRHVSTzd3Y3htaGt1dEN3SkhfVHZNMTJITDZmWVZoaFExT0xRd3lFQW9YNDNFVWhFV05ma3BGNGVSM3QwQ2h0RG1jSDgxV0JreWIxaFNOY1lJTTFpMTUtYTlGT2tpQTFmY0I5R1dKQVNRclQ4eWUyUWlB",
-      "title": "対話型ＡＩ「クロード」使ったＡＩ研究開発を制限へ、自己改善繰り返し制御不能になる事態防ぐ…アンソロピック",
-      "summary": "対話型ＡＩ「クロード」使ったＡＩ研究開発を制限へ、自己改善繰り返し制御不能になる事態防ぐ…アンソロピック",
+      "title": "アンソロピック、対話型ＡＩ「クロード」使ったＡＩ研究開発制限へ…自己改善繰り返し制御不能になる事態防ぐ (読売新聞オンライン)",
+      "summary": "アンソロピック、対話型ＡＩ「クロード」使ったＡＩ研究開発制限へ…自己改善繰り返し制御不能になる事態防ぐ (読売新聞オンライン)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVpIdDZRTjE1S2VhQzU0TTVfTXNLRHVSTzd3Y3htaGt1dEN3SkhfVHZNMTJITDZmWVZoaFExT0xRd3lFQW9YNDNFVWhFV05ma3BGNGVSM3QwQ2h0RG1jSDgxV0JreWIxaFNOY1lJTTFpMTUtYTlGT2tpQTFmY0I5R1dKQVNRclQ4eWUyUWlB?oc=5",
       "source": "Yahoo!ニュース",
       "category": "science",
@@ -153,69 +216,6 @@
       "source": "ｄメニューニュース",
       "category": "science",
       "publishedAt": "2026-12-19T09:51:00.000Z"
-    },
-    {
-      "id": "CBMiXkFVX3lxTE90RDVFSGgyUFdmMjN3NDgxSGUza0V2d1h4UlVVODA0UHNxYkQ5YXVPQzRhRzRqV3NMa3I1eU1RNDZJWHRUMzI1YW1hWkdnd2E2ZndqLWNWTGZheXpBRmc",
-      "title": "アンソロピック クロードでのAI研究開発を制限へ (2026年12月19日掲載)",
-      "summary": "アンソロピック クロードでのAI研究開発を制限へ (2026年12月19日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RDVFSGgyUFdmMjN3NDgxSGUza0V2d1h4UlVVODA0UHNxYkQ5YXVPQzRhRzRqV3NMa3I1eU1RNDZJWHRUMzI1YW1hWkdnd2E2ZndqLWNWTGZheXpBRmc?oc=5",
-      "source": "ライブドアニュース",
-      "category": "science",
-      "publishedAt": "2026-12-19T09:51:00.000Z"
-    },
-    {
-      "id": "CBMiiAFBVV95cUxNVE1NNVNZeUYwYUNjdENDVkhGNDlZY3prMWNxaGpUZmlOd3ktR0lZN09nODhKdkZKRnRkZDBpckhvRDdQSGl2bU9JT3dzT1FoSDZlWk11TGNlRTJ5aDZNUFRUZlpqZk0tOWEzZHhHQVc2VmdTbFBDQlJOY09pcG1hY21hYWdSYzRw",
-      "title": "「環境を変えて良かった」 長野県の“地元民が本当に住みやすい街”ランキング上位に「近所の人はいっぱい野菜くれる」「松本まで近いので都市部をぶらつく楽しみ方も可能」の声（ねとらぼ）",
-      "summary": "「環境を変えて良かった」 長野県の“地元民が本当に住みやすい街”ランキング上位に「近所の人はいっぱい野菜くれる」「松本まで近いので都市部をぶらつく楽しみ方も可能」の声（ねとらぼ）",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVE1NNVNZeUYwYUNjdENDVkhGNDlZY3prMWNxaGpUZmlOd3ktR0lZN09nODhKdkZKRnRkZDBpckhvRDdQSGl2bU9JT3dzT1FoSDZlWk11TGNlRTJ5aDZNUFRUZlpqZk0tOWEzZHhHQVc2VmdTbFBDQlJOY09pcG1hY21hYWdSYzRw?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "climate",
-      "publishedAt": "2026-12-19T09:30:00.000Z"
-    },
-    {
-      "id": "CBMiX0FVX3lxTE9jSEVucU1aa04xR0w4ZUFJTHVlTjBBR0c4QktuU3J4MEgwejlJS2l4TU5DbXNnVDJMLXJhZUhCaXZ1SThKRkR5SGd2STAtVjY0d0F5ZG5Bd21uQ2FEOUhn",
-      "title": "登戸・向ヶ丘遊園の空き地を、地域の居場所に",
-      "summary": "登戸・向ヶ丘遊園の空き地を、地域の居場所に",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jSEVucU1aa04xR0w4ZUFJTHVlTjBBR0c4QktuU3J4MEgwejlJS2l4TU5DbXNnVDJMLXJhZUhCaXZ1SThKRkR5SGd2STAtVjY0d0F5ZG5Bd21uQ2FEOUhn?oc=5",
-      "source": "選挙ドットコム",
-      "category": "community",
-      "publishedAt": "2026-12-19T09:25:10.000Z"
-    },
-    {
-      "id": "CBMiW0FVX3lxTE1mSUVnMkJQVjd4cnkzQ2EyeE1HVkJzXzdNRnFhRHZjTTJlZUJNZWd5dXFkZmVuLXREeUpyLUF3X2hLOWVHc3F5ZVlnU1p0c2dOTkJGNGhuNW1tbkU",
-      "title": "田園調布でトラックが高架に衝突 鉄道運行に影響なし",
-      "summary": "田園調布でトラックが高架に衝突 鉄道運行に影響なし",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mSUVnMkJQVjd4cnkzQ2EyeE1HVkJzXzdNRnFhRHZjTTJlZUJNZWd5dXFkZmVuLXREeUpyLUF3X2hLOWVHc3F5ZVlnU1p0c2dOTkJGNGhuNW1tbkU?oc=5",
-      "source": "ABEMA",
-      "category": "mobility",
-      "publishedAt": "2026-12-19T09:19:54.000Z"
-    },
-    {
-      "id": "CBMiXkFVX3lxTE1kRTlaZ0lTOXBfTTZ5VkhiXzZQdlRsNFNuNFhtcHBFcHRmb2I5VDFXeEN2dlVOWXhmN25DdXM3bFNBQmo3c3FseGtaRWc2MnZwNVNiQjBkT3BXdXpYa2c",
-      "title": "［鉄道運行情報］特急いなほなど計6本運休 停電のため（12月19日）",
-      "summary": "［鉄道運行情報］特急いなほなど計6本運休 停電のため（12月19日）",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kRTlaZ0lTOXBfTTZ5VkhiXzZQdlRsNFNuNFhtcHBFcHRmb2I5VDFXeEN2dlVOWXhmN25DdXM3bFNBQmo3c3FseGtaRWc2MnZwNVNiQjBkT3BXdXpYa2c?oc=5",
-      "source": "新潟日報",
-      "category": "mobility",
-      "publishedAt": "2026-12-19T09:15:00.000Z"
-    },
-    {
-      "id": "CBMiYkFVX3lxTE9QSVQ4cHdjaDY5S1Fkdl8yRFhxbHNrSG9jVFNwbHhwTTRrZFFXUjhyRzBtcGlwSEtWNkhRRExXRjZscDFfdEdycVR3bXJDbF9ZNFV5Y0dvZFpPbEJiVnJkdWZn",
-      "title": "子育てなど困りごとを地域で助け合い 佐賀市でキックオフイベント【佐賀県】｜佐賀のニュース",
-      "summary": "子育てなど困りごとを地域で助け合い 佐賀市でキックオフイベント【佐賀県】｜佐賀のニュース",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QSVQ4cHdjaDY5S1Fkdl8yRFhxbHNrSG9jVFNwbHhwTTRrZFFXUjhyRzBtcGlwSEtWNkhRRExXRjZscDFfdEdycVR3bXJDbF9ZNFV5Y0dvZFpPbEJiVnJkdWZn?oc=5",
-      "source": "サガテレビ",
-      "category": "community",
-      "publishedAt": "2026-12-19T09:00:00.000Z"
-    },
-    {
-      "id": "CBMiTkFVX3lxTE5pNk4tQWxRR24tSVIyLXNLVHRqRk9kamhtaFd0WU44Zzl2OXRDVXlHdkV4aVRteWRBZTBWY0ZFLUNZMVJ6Y1lpcEE0dUllZw",
-      "title": "子育てなど困りごとを地域で助け合い 佐賀市でキックオフイベント【佐賀県】",
-      "summary": "子育てなど困りごとを地域で助け合い 佐賀市でキックオフイベント【佐賀県】",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pNk4tQWxRR24tSVIyLXNLVHRqRk9kamhtaFd0WU44Zzl2OXRDVXlHdkV4aVRteWRBZTBWY0ZFLUNZMVJ6Y1lpcEE0dUllZw?oc=5",
-      "source": "FNNプライムオンライン",
-      "category": "community",
-      "publishedAt": "2026-12-19T09:00:00.000Z"
     }
   ]
 }
